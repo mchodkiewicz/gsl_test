@@ -1,0 +1,7 @@
+Package: gsl
+Version: 2.8
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: f5d86fbebcbe2baa2c15547da5997d8bd6424125ccd2a0fd45ce9a748c7d3236
+Description: The GNU Scientific Library is a numerical library for C and C++ programmers

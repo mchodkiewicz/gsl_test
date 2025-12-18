@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "default",
+      "inherits": "vcpkg",
+      "environment": {
+        "VCPKG_ROOT": "D:\\programowanie\\vcpkg\\vcpkg",
+        "VCPKG_DEFAULT_TRIPLET": "x64-windows"
+      },
+      "cacheVariables": {
+        "DISCAMB_LIBRARY_PATH": "D:\\programowanie\\biblioteki\\discamb\\discamb-project\\DiSCaMB\\vs2022\\lib",
+        "DISCAMB_INCLUDE_PATH": "D:\\programowanie\\biblioteki\\discamb\\discamb-project\\DiSCaMB\\vs2022\\include"
+      }
+    }
+  ]
+}

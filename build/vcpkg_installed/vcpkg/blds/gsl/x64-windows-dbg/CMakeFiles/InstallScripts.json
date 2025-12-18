@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/admin/source/repos/gsl_test/build/vcpkg_installed/vcpkg/blds/gsl/x64-windows-dbg/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,5 @@
+C:/Users/admin/source/repos/gsl_test/build/vcpkg_installed/vcpkg/pkgs/gsl_x64-windows/debug/lib/pkgconfig/gsl.pc
+C:/Users/admin/source/repos/gsl_test/build/vcpkg_installed/vcpkg/pkgs/gsl_x64-windows/debug/lib/gsld.lib
+C:/Users/admin/source/repos/gsl_test/build/vcpkg_installed/vcpkg/pkgs/gsl_x64-windows/debug/bin/gsld.dll
+C:/Users/admin/source/repos/gsl_test/build/vcpkg_installed/vcpkg/pkgs/gsl_x64-windows/debug/lib/gslcblasd.lib
+C:/Users/admin/source/repos/gsl_test/build/vcpkg_installed/vcpkg/pkgs/gsl_x64-windows/debug/bin/gslcblasd.dll

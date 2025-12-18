@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/admin/source/repos/gsl_test/build/cmake_install.cmake",
+		"C:/Users/admin/source/repos/gsl_test/build/gsl_test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
